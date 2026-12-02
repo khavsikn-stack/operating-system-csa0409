@@ -1,0 +1,3 @@
+Scheduler,Tasks,Makespan_ms,AvgResponse_ms,p50_Resp_ms,p95_Resp_ms,p99_Resp_ms,AvgTurnaround_ms,p50_Turn_ms,p95_Turn_ms,p99_Turn_ms,LCAvg_Turn_ms,LCP99_Turn_ms,IOAvg_Turn_ms,CPUAvg_Turn_ms,BatchAvg_Turn_ms,CPU_Util_Pct,Disk_Util_Pct,ContextSwitches,DeadlineMisses,MissRate_Pct
+Baseline_CFS_Deadline,500,7060,1.19831,0.104102,4.56145,6.6323,58.1578,20.2516,221.583,313.686,7.14612,16.4245,19.9086,181.384,78.6854,73.5313,31.6053,5987,1,0.2
+WACDS_Coordinated,500,7060,0.777511,0,3.98637,6.40307,56.0921,18.8539,205.448,275.949,5.68955,11.3528,18.0644,164.385,88.5814,73.2457,31.6053,5767,0,0
